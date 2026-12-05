@@ -633,6 +633,14 @@
       "fans": 1673838
     },
     {
+      "room_id": "3487376",
+      "cate_id": 1,
+      "nickname": "Drop辛巴",
+      "game_name": "英雄联盟",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202011/42f265631dce468483570c5bff6fbdf3_middle.jpg?rltime",
+      "fans": 1592780
+    },
+    {
       "room_id": "226037",
       "cate_id": 1,
       "nickname": "MQ丶蜘蛛馍",
@@ -663,14 +671,6 @@
       "game_name": "英雄联盟",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202004/c41398bba6534dc7959a3884269bf12b_middle.jpg?rltime",
       "fans": 1548349
-    },
-    {
-      "room_id": "3487376",
-      "cate_id": 1,
-      "nickname": "Drop辛巴",
-      "game_name": "英雄联盟",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202011/42f265631dce468483570c5bff6fbdf3_middle.jpg?rltime",
-      "fans": 1516910
     },
     {
       "room_id": "52",
