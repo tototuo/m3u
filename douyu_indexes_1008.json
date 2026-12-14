@@ -1993,14 +1993,6 @@
       "fans": 69930
     },
     {
-      "room_id": "5964044",
-      "cate_id": 1008,
-      "nickname": "Q覃小七",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202309/b3ca4289a03847a6b4a0d018ce5c6ec2_middle.jpg?rltime",
-      "fans": 69718
-    },
-    {
       "room_id": "6434076",
       "cate_id": 1008,
       "nickname": "酷酷Kuu",
@@ -2175,6 +2167,14 @@
       "game_name": "星秀",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202201/7dda82a4835e4068ba0926b5adbebbf0_middle.jpg?rltime",
       "fans": 63341
+    },
+    {
+      "room_id": "5964044",
+      "cate_id": 1008,
+      "nickname": "Q覃小七",
+      "game_name": "星秀",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202309/b3ca4289a03847a6b4a0d018ce5c6ec2_middle.jpg?rltime",
+      "fans": 63253
     },
     {
       "room_id": "3845571",
