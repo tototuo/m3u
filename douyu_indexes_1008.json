@@ -1961,14 +1961,6 @@
       "fans": 72536
     },
     {
-      "room_id": "2228580",
-      "cate_id": 1008,
-      "nickname": "米米nnn",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202608/f2dc578d0a604f869515eadf3b2a2238_middle.jpg?rltime",
-      "fans": 71380
-    },
-    {
       "room_id": "9724918",
       "cate_id": 1008,
       "nickname": "小肉包oni",
@@ -2079,6 +2071,14 @@
       "game_name": "星秀",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202208/2ac41e26c4784506b4fd5ff85d65c59e_middle.jpg?rltime",
       "fans": 64959
+    },
+    {
+      "room_id": "2228580",
+      "cate_id": 1008,
+      "nickname": "米米nnn",
+      "game_name": "星秀",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202608/f2dc578d0a604f869515eadf3b2a2238_middle.jpg?rltime",
+      "fans": 64571
     },
     {
       "room_id": "8870700",
@@ -2319,14 +2319,6 @@
       "game_name": "星秀",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202505/a17d42702b974cbca9d0b631668aaf09_middle.jpg?rltime",
       "fans": 53474
-    },
-    {
-      "room_id": "4254153",
-      "cate_id": 1008,
-      "nickname": "夏小草Zzz",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202502/49df74f87b2d415dafe1da9dfe000417_middle.jpg?rltime",
-      "fans": 53186
     },
     {
       "room_id": "2701816",
