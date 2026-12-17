@@ -1897,14 +1897,6 @@
       "fans": 75270
     },
     {
-      "room_id": "6859029",
-      "cate_id": 1008,
-      "nickname": "诗怡同学",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202204/ecbc17b3fee744ebaee89c93c0022ebf_middle.jpg?rltime",
-      "fans": 74979
-    },
-    {
       "room_id": "9426894",
       "cate_id": 1008,
       "nickname": "国民小樱桃",
@@ -1959,6 +1951,14 @@
       "game_name": "星秀",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202408/4a718bcac7ad43ae977e34411342571b_middle.jpg?rltime",
       "fans": 71320
+    },
+    {
+      "room_id": "6859029",
+      "cate_id": 1008,
+      "nickname": "诗怡同学",
+      "game_name": "星秀",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202204/ecbc17b3fee744ebaee89c93c0022ebf_middle.jpg?rltime",
+      "fans": 71228
     },
     {
       "room_id": "5878414",
