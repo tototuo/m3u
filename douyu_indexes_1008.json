@@ -389,7 +389,7 @@
       "cate_id": 1008,
       "nickname": "慕慕Liora",
       "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202611/09bbf5575761465c8fddcf10c39d0336_middle.jpg?rltime",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202612/c4ce36a74ec04d8abc8cc304956f592c_middle.jpg?rltime",
       "fans": 417495
     },
     {
@@ -1409,14 +1409,6 @@
       "fans": 111373
     },
     {
-      "room_id": "2196871",
-      "cate_id": 1008,
-      "nickname": "小熙阿",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202405/c1abaddc0e8b4a139cbe97514a356e0e_middle.jpg?rltime",
-      "fans": 111065
-    },
-    {
       "room_id": "4125556",
       "cate_id": 1008,
       "nickname": "Skr丶大伟伟",
@@ -1471,6 +1463,14 @@
       "game_name": "星秀",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202608/56ae32c649684c649a24d04c14215d37_middle.jpg?rltime",
       "fans": 105072
+    },
+    {
+      "room_id": "2196871",
+      "cate_id": 1008,
+      "nickname": "小熙阿",
+      "game_name": "星秀",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202405/c1abaddc0e8b4a139cbe97514a356e0e_middle.jpg?rltime",
+      "fans": 105014
     },
     {
       "room_id": "8825162",
@@ -2249,14 +2249,6 @@
       "fans": 58750
     },
     {
-      "room_id": "5271808",
-      "cate_id": 1008,
-      "nickname": "酥小a垚莹",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202510/a9f69752ccd24e2394dca07a3ab6723a_middle.jpg?rltime",
-      "fans": 57003
-    },
-    {
       "room_id": "10666351",
       "cate_id": 1008,
       "nickname": "仙呗呗丶",
@@ -2303,6 +2295,14 @@
       "game_name": "星秀",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202504/4d6827284eb7472c8c07532d8581d3a6_middle.jpg?rltime",
       "fans": 54195
+    },
+    {
+      "room_id": "5271808",
+      "cate_id": 1008,
+      "nickname": "酥小a垚莹",
+      "game_name": "星秀",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202510/a9f69752ccd24e2394dca07a3ab6723a_middle.jpg?rltime",
+      "fans": 54048
     },
     {
       "room_id": "9287115",
