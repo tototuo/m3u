@@ -849,14 +849,6 @@
       "fans": 209173
     },
     {
-      "room_id": "6135669",
-      "cate_id": 1008,
-      "nickname": "甜星kitty",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202609/d59c8cb25e1747c28d6885c9382f18e3_middle.jpg?rltime",
-      "fans": 209012
-    },
-    {
       "room_id": "591657",
       "cate_id": 1008,
       "nickname": "添财慧",
@@ -895,6 +887,14 @@
       "game_name": "星秀",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202309/1e092f88da2b43e7b58c15503b5b5d1a_middle.jpg?rltime",
       "fans": 198906
+    },
+    {
+      "room_id": "6135669",
+      "cate_id": 1008,
+      "nickname": "甜星kitty",
+      "game_name": "星秀",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202609/d59c8cb25e1747c28d6885c9382f18e3_middle.jpg?rltime",
+      "fans": 198534
     },
     {
       "room_id": "5129722",
@@ -1481,14 +1481,6 @@
       "fans": 104435
     },
     {
-      "room_id": "1417930",
-      "cate_id": 1008,
-      "nickname": "冷风yys",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202511/7d844b6ddd274518a4ab55a68b700a39_middle.jpg?rltime",
-      "fans": 104070
-    },
-    {
       "room_id": "4448140",
       "cate_id": 1008,
       "nickname": "电动2只errr",
@@ -1615,6 +1607,14 @@
       "game_name": "星秀",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202409/ae7c173be38a4b1d9c86873450780ef5_middle.jpg?rltime",
       "fans": 97361
+    },
+    {
+      "room_id": "1417930",
+      "cate_id": 1008,
+      "nickname": "冷风yys",
+      "game_name": "星秀",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202511/7d844b6ddd274518a4ab55a68b700a39_middle.jpg?rltime",
+      "fans": 95375
     },
     {
       "room_id": "6079455",
