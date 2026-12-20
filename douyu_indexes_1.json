@@ -2769,14 +2769,6 @@
       "fans": 157745
     },
     {
-      "room_id": "8256300",
-      "cate_id": 1,
-      "nickname": "子敬ad",
-      "game_name": "英雄联盟",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202004/b4b159552f5e43ffa1bf5324533c2921_middle.jpg?rltime",
-      "fans": 155851
-    },
-    {
       "room_id": "194635",
       "cate_id": 1,
       "nickname": "临界",
@@ -2807,6 +2799,14 @@
       "game_name": "英雄联盟",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202405/d914b0bdf6214a5b9e24484189921267_middle.jpg?rltime",
       "fans": 149393
+    },
+    {
+      "room_id": "8256300",
+      "cate_id": 1,
+      "nickname": "子敬ad",
+      "game_name": "英雄联盟",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202004/b4b159552f5e43ffa1bf5324533c2921_middle.jpg?rltime",
+      "fans": 148034
     },
     {
       "room_id": "2561523",
