@@ -2297,14 +2297,6 @@
       "fans": 54195
     },
     {
-      "room_id": "5271808",
-      "cate_id": 1008,
-      "nickname": "酥小a垚莹",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202510/a9f69752ccd24e2394dca07a3ab6723a_middle.jpg?rltime",
-      "fans": 54048
-    },
-    {
       "room_id": "9287115",
       "cate_id": 1008,
       "nickname": "望舒Iris",
@@ -2415,6 +2407,14 @@
       "game_name": "星秀",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202606/fae1c82a6c89459690f2b61695b58214_middle.jpg?rltime",
       "fans": 50666
+    },
+    {
+      "room_id": "5271808",
+      "cate_id": 1008,
+      "nickname": "酥小a垚莹",
+      "game_name": "星秀",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202510/a9f69752ccd24e2394dca07a3ab6723a_middle.jpg?rltime",
+      "fans": 50602
     },
     {
       "room_id": "8801257",

@@ -1225,14 +1225,6 @@
       "fans": 695449
     },
     {
-      "room_id": "673305",
-      "cate_id": 1,
-      "nickname": "英雄联盟赛事3",
-      "game_name": "英雄联盟",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202308/af4f3247b74c48d188f5648e5bb75649_middle.jpg?rltime",
-      "fans": 694952
-    },
-    {
       "room_id": "12289947",
       "cate_id": 1,
       "nickname": "狂鸟丶天天-90327",
@@ -1287,6 +1279,14 @@
       "game_name": "英雄联盟",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avanew/face/201611/02/15/87b942ce0b690a7e46d93d5a55ee4c10_middle.jpg?rltime",
       "fans": 660465
+    },
+    {
+      "room_id": "673305",
+      "cate_id": 1,
+      "nickname": "英雄联盟赛事3",
+      "game_name": "英雄联盟",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202308/af4f3247b74c48d188f5648e5bb75649_middle.jpg?rltime",
+      "fans": 660168
     },
     {
       "room_id": "916749",
