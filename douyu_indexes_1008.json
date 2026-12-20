@@ -1521,14 +1521,6 @@
       "fans": 101115
     },
     {
-      "room_id": "10543844",
-      "cate_id": 1008,
-      "nickname": "桃桃酱Cathy",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202610/deb7e97b3f8d415c9ac2f73d73653cc2_middle.jpg?rltime",
-      "fans": 100949
-    },
-    {
       "room_id": "9470217",
       "cate_id": 1008,
       "nickname": "月薇薇吖",
@@ -1647,6 +1639,14 @@
       "game_name": "星秀",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202411/d0330d9da7254ab9ba867f8b26112fae_middle.jpg?rltime",
       "fans": 93030
+    },
+    {
+      "room_id": "10543844",
+      "cate_id": 1008,
+      "nickname": "桃桃酱Cathy",
+      "game_name": "星秀",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202610/deb7e97b3f8d415c9ac2f73d73653cc2_middle.jpg?rltime",
+      "fans": 92984
     },
     {
       "room_id": "2293708",
@@ -2423,6 +2423,14 @@
       "game_name": "星秀",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202207/4d62cfb79a9d4f8d9518671a8c5b3386_middle.jpg?rltime",
       "fans": 50472
+    },
+    {
+      "room_id": "9676000",
+      "cate_id": 1008,
+      "nickname": "零奇零西",
+      "game_name": "星秀",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202402/b1b84af6791046fca04ea395168c6b6b_middle.jpg?rltime",
+      "fans": 50114
     },
     {
       "room_id": "6511427",
