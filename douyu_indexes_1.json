@@ -1385,14 +1385,6 @@
       "fans": 609438
     },
     {
-      "room_id": "6717704",
-      "cate_id": 1,
-      "nickname": "峡谷杀神酱油瓶",
-      "game_name": "英雄联盟",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/201905/d48aa9e3375a483589bad36549228844_middle.jpg?rltime",
-      "fans": 599511
-    },
-    {
       "room_id": "4918532",
       "cate_id": 1,
       "nickname": "女战士丶姝玥",
@@ -1415,6 +1407,14 @@
       "game_name": "英雄联盟",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202204/1a56982bd5434550aa2323dcf9ca0a3f_middle.jpg?rltime",
       "fans": 569092
+    },
+    {
+      "room_id": "6717704",
+      "cate_id": 1,
+      "nickname": "峡谷杀神酱油瓶",
+      "game_name": "英雄联盟",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/201905/d48aa9e3375a483589bad36549228844_middle.jpg?rltime",
+      "fans": 565692
     },
     {
       "room_id": "12268240",

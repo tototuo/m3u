@@ -225,14 +225,6 @@
       "fans": 628841
     },
     {
-      "room_id": "3866447",
-      "cate_id": 1008,
-      "nickname": "十二月老铁",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202512/abe496c7a7f8440db241e295b4b42e5e_middle.jpg?rltime",
-      "fans": 619568
-    },
-    {
       "room_id": "6999879",
       "cate_id": 1008,
       "nickname": "艺瑟妃",
@@ -247,6 +239,14 @@
       "game_name": "星秀",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202103/54dfde356f704aa0aedcf6c7a8d619e2_middle.jpg?rltime",
       "fans": 592001
+    },
+    {
+      "room_id": "3866447",
+      "cate_id": 1008,
+      "nickname": "十二月老铁",
+      "game_name": "星秀",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202512/abe496c7a7f8440db241e295b4b42e5e_middle.jpg?rltime",
+      "fans": 582635
     },
     {
       "room_id": "6677800",
