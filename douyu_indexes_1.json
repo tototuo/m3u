@@ -2241,14 +2241,6 @@
       "fans": 240714
     },
     {
-      "room_id": "108780",
-      "cate_id": 1,
-      "nickname": "兮饭锐雯",
-      "game_name": "英雄联盟",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202209/eaaf5182f4ac4f3a9347d011ff79985a_middle.jpg?rltime",
-      "fans": 240181
-    },
-    {
       "room_id": "9756096",
       "cate_id": 1,
       "nickname": "YTG丶落幕",
@@ -2295,6 +2287,14 @@
       "game_name": "英雄联盟",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202108/71b45ab0e0ca449cb35a8ef5cc8bce63_middle.jpg?rltime",
       "fans": 228092
+    },
+    {
+      "room_id": "108780",
+      "cate_id": 1,
+      "nickname": "兮饭锐雯",
+      "game_name": "英雄联盟",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202209/eaaf5182f4ac4f3a9347d011ff79985a_middle.jpg?rltime",
+      "fans": 226352
     },
     {
       "room_id": "3813562",
@@ -4141,7 +4141,7 @@
       "cate_id": 1,
       "nickname": "可达鸽psydove",
       "game_name": "英雄联盟",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202610/35c57a9273cd4f26a29bbc5e89a7f6d3_middle.jpg?rltime",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202612/d07e1b69ddd74250b37139b64ddf010f_middle.jpg?rltime",
       "fans": 67567
     },
     {

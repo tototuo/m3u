@@ -993,14 +993,6 @@
       "fans": 169821
     },
     {
-      "room_id": "4566947",
-      "cate_id": 1008,
-      "nickname": "关晓羽",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/201903/70e0187050c246108288a785ea287ea9_middle.jpg?rltime",
-      "fans": 169789
-    },
-    {
       "room_id": "5522765",
       "cate_id": 1008,
       "nickname": "我是小怡呀",
@@ -1095,6 +1087,14 @@
       "game_name": "星秀",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202607/786b395ddf104a8e98cc28647dfe099d_middle.jpg?rltime",
       "fans": 152681
+    },
+    {
+      "room_id": "4566947",
+      "cate_id": 1008,
+      "nickname": "关晓羽",
+      "game_name": "星秀",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/201903/70e0187050c246108288a785ea287ea9_middle.jpg?rltime",
+      "fans": 151265
     },
     {
       "room_id": "10106809",
@@ -1353,14 +1353,6 @@
       "fans": 119531
     },
     {
-      "room_id": "5012670",
-      "cate_id": 1008,
-      "nickname": "林芊又",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202305/860cd22b5a414261a5253196c208e278_middle.jpg?rltime",
-      "fans": 118044
-    },
-    {
       "room_id": "5516960",
       "cate_id": 1008,
       "nickname": "橘猫酱R",
@@ -1383,6 +1375,14 @@
       "game_name": "星秀",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202303/817fdad655614912ac3ca24857c483e8_middle.jpg?rltime",
       "fans": 112252
+    },
+    {
+      "room_id": "5012670",
+      "cate_id": 1008,
+      "nickname": "林芊又",
+      "game_name": "星秀",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202305/860cd22b5a414261a5253196c208e278_middle.jpg?rltime",
+      "fans": 112092
     },
     {
       "room_id": "5350435",
@@ -2393,22 +2393,6 @@
       "fans": 51204
     },
     {
-      "room_id": "6597029",
-      "cate_id": 1008,
-      "nickname": "养了猪",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202608/56bff1d0ee27441281259fbed33a7930_middle.jpg?rltime",
-      "fans": 50879
-    },
-    {
-      "room_id": "3870218",
-      "cate_id": 1008,
-      "nickname": "丶丶阿阳",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202606/fae1c82a6c89459690f2b61695b58214_middle.jpg?rltime",
-      "fans": 50666
-    },
-    {
       "room_id": "5271808",
       "cate_id": 1008,
       "nickname": "酥小a垚莹",
@@ -2469,7 +2453,7 @@
       "cate_id": 1008,
       "nickname": "阿七Viki",
       "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202612/7650d8b9dc844b718811706943f4e5d3_middle.jpg?rltime",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202612/55a6daacfcd043c8a13e6b074e5c836e_middle.jpg?rltime",
       "fans": 50002
     }
   ]
