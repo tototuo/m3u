@@ -1457,14 +1457,6 @@
       "fans": 107013
     },
     {
-      "room_id": "5852816",
-      "cate_id": 1008,
-      "nickname": "橘子miya",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202608/56ae32c649684c649a24d04c14215d37_middle.jpg?rltime",
-      "fans": 105072
-    },
-    {
       "room_id": "2196871",
       "cate_id": 1008,
       "nickname": "小熙阿",
@@ -1599,6 +1591,14 @@
       "game_name": "星秀",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202409/ae7c173be38a4b1d9c86873450780ef5_middle.jpg?rltime",
       "fans": 97361
+    },
+    {
+      "room_id": "5852816",
+      "cate_id": 1008,
+      "nickname": "橘子miya",
+      "game_name": "星秀",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202608/56ae32c649684c649a24d04c14215d37_middle.jpg?rltime",
+      "fans": 96954
     },
     {
       "room_id": "1417930",
@@ -2125,7 +2125,7 @@
       "cate_id": 1008,
       "nickname": "小童酱酱",
       "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202608/c8465ea927464b91a31d74b9e2e7f58b_middle.jpg?rltime",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202612/69af23cdd28e4cc6a51cc0ecb1002760_middle.jpg?rltime",
       "fans": 64200
     },
     {
@@ -2439,14 +2439,6 @@
       "game_name": "星秀",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202403/5cd15f743e834ee581f463c754c2b99f_middle.jpg?rltime",
       "fans": 50031
-    },
-    {
-      "room_id": "9693493",
-      "cate_id": 1008,
-      "nickname": "小阿青Angel",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202211/90d61e3e929d4b2394f7f4abba10bcc5_middle.jpg?rltime",
-      "fans": 50005
     },
     {
       "room_id": "9698055",
