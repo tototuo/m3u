@@ -2113,14 +2113,6 @@
       "fans": 277350
     },
     {
-      "room_id": "216895",
-      "cate_id": 1,
-      "nickname": "长歌与小见见",
-      "game_name": "英雄联盟",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/201809/25c7f1005111929ef131dad697453609_middle.jpg?rltime",
-      "fans": 273247
-    },
-    {
       "room_id": "7659086",
       "cate_id": 1,
       "nickname": "小盒子o3o",
@@ -2167,6 +2159,14 @@
       "game_name": "英雄联盟",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202503/f6b52a09946d45339d7a38d9d7082cb7_middle.jpg?rltime",
       "fans": 256778
+    },
+    {
+      "room_id": "216895",
+      "cate_id": 1,
+      "nickname": "长歌与小见见",
+      "game_name": "英雄联盟",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/201809/25c7f1005111929ef131dad697453609_middle.jpg?rltime",
+      "fans": 256039
     },
     {
       "room_id": "7592343",
