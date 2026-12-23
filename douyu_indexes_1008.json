@@ -177,14 +177,6 @@
       "fans": 698535
     },
     {
-      "room_id": "3583605",
-      "cate_id": 1008,
-      "nickname": "宋鲸儿",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202510/9477abf4ce2c4e7eb7739c5de87c2adb_middle.jpg?rltime",
-      "fans": 696027
-    },
-    {
       "room_id": "591080",
       "cate_id": 1008,
       "nickname": "是佐拉喔",
@@ -215,6 +207,14 @@
       "game_name": "星秀",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202402/7554bf1aa04a4e16a3cbbe4f691f8f35_middle.jpg?rltime",
       "fans": 660807
+    },
+    {
+      "room_id": "3583605",
+      "cate_id": 1008,
+      "nickname": "宋鲸儿",
+      "game_name": "星秀",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202510/9477abf4ce2c4e7eb7739c5de87c2adb_middle.jpg?rltime",
+      "fans": 656965
     },
     {
       "room_id": "6699267",
@@ -1425,14 +1425,6 @@
       "fans": 108616
     },
     {
-      "room_id": "2165978",
-      "cate_id": 1008,
-      "nickname": "刘喵喵喵丶",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202211/8cda902dc4ac4e03babbf8101da701ac_middle.jpg?rltime",
-      "fans": 108568
-    },
-    {
       "room_id": "5303763",
       "cate_id": 1008,
       "nickname": "小北熙ya",
@@ -1503,6 +1495,14 @@
       "game_name": "星秀",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202608/8310632f268441209818bcef50dfbe64_middle.jpg?rltime",
       "fans": 101827
+    },
+    {
+      "room_id": "2165978",
+      "cate_id": 1008,
+      "nickname": "刘喵喵喵丶",
+      "game_name": "星秀",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202211/8cda902dc4ac4e03babbf8101da701ac_middle.jpg?rltime",
+      "fans": 101505
     },
     {
       "room_id": "9207931",
@@ -1809,14 +1809,6 @@
       "fans": 80456
     },
     {
-      "room_id": "4386404",
-      "cate_id": 1008,
-      "nickname": "成都55张",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202611/80d09be07b1342b6bd28a983c49e63c6_middle.jpg?rltime",
-      "fans": 80380
-    },
-    {
       "room_id": "7703021",
       "cate_id": 1008,
       "nickname": "丸子君大魔王",
@@ -1895,6 +1887,14 @@
       "game_name": "星秀",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202508/df47e334d76441de8fa2268c4e3ae6d1_middle.jpg?rltime",
       "fans": 75270
+    },
+    {
+      "room_id": "4386404",
+      "cate_id": 1008,
+      "nickname": "成都55张",
+      "game_name": "星秀",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202611/80d09be07b1342b6bd28a983c49e63c6_middle.jpg?rltime",
+      "fans": 74965
     },
     {
       "room_id": "9426894",
