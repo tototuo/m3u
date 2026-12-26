@@ -745,14 +745,6 @@
       "fans": 237378
     },
     {
-      "room_id": "974047",
-      "cate_id": 1008,
-      "nickname": "cbb丶丶",
-      "game_name": "星秀",
-      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202305/77d71cf624db4800bc8439af056bb1d8_middle.jpg?rltime",
-      "fans": 236991
-    },
-    {
       "room_id": "457200",
       "cate_id": 1008,
       "nickname": "尖尖同学Zzz",
@@ -799,6 +791,14 @@
       "game_name": "星秀",
       "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202209/499c1f55450d49ab8ed86c63fb399e2b_middle.jpg?rltime",
       "fans": 220482
+    },
+    {
+      "room_id": "974047",
+      "cate_id": 1008,
+      "nickname": "cbb丶丶",
+      "game_name": "星秀",
+      "avatar_mid": "https://apic.douyucdn.cn/upload/avatar_v3/202305/77d71cf624db4800bc8439af056bb1d8_middle.jpg?rltime",
+      "fans": 220248
     },
     {
       "room_id": "5587551",
